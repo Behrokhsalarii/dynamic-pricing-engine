@@ -1,0 +1,6 @@
+scenario,m_star,boundary_flag,is_boundary,demand_change_at_m_star,uplift_per_1000,uplift_pct,analytic_interior_m_star
+constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,24810.506053151534,540.6609511255891,
+constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,14004.909133713343,305.1895626973353,
+constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,8299.296350901845,180.8550558839469,4.7892724291928035
+constant_e=-2.0,1.6,interior,False,-0.609375,2533.620043719936,55.21166798024564,1.5964241430642674
+logistic_k=4_mid=1.2,1.25,interior,False,-0.34756137364410333,2114.3950841537844,46.07607981896221,

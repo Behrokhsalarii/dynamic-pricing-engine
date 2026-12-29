@@ -1,0 +1,6 @@
+feature_group,columns,mae_increase_mean,mae_increase_sd,baseline_mae
+route_estimate,"trip_miles, trip_minutes",10.915716532506131,0.040709860700175425,3.7604218020471265
+zones,"PULocationID, DOLocationID",1.2216257483161705,0.01889904526639836,3.7604218020471265
+platform_and_flags,"hvfhs_license_num, shared_request_flag, wav_request_flag",0.27483101874796684,0.0028755091813687733,3.7604218020471265
+time_of_request,"hour, dow",0.07586214765773051,0.002468084354367682,3.7604218020471265
+market_state,"recent_requests_60m_log1p, demand_pressure_log",0.01734298122825839,0.0028834019932234213,3.7604218020471265

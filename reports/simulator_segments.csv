@@ -1,0 +1,126 @@
+pu_borough,time_band,scenario,m_star,boundary_flag,is_boundary,demand_change_at_m_star,uplift_per_1000,uplift_pct,trips
+Bronx,evening_peak,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,19694.134556401423,1006.3708709240773,3360
+Bronx,evening_peak,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,11736.399670478593,599.7303777968485,3360
+Bronx,evening_peak,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,7534.525935426581,385.014502968888,3360
+Bronx,evening_peak,constant_e=-2.0,1.78,interior,False,-0.6843832849387703,3017.1433154326733,154.176114586756,3360
+Bronx,evening_peak,logistic_k=4_mid=1.2,1.2999999999999998,interior,False,-0.41836640214332155,2269.073567768735,115.94972787692168,3360
+Bronx,late_evening,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,18397.857408899337,776.0624387876303,2226
+Bronx,late_evening,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,10764.501094287469,454.0705358181502,2226
+Bronx,late_evening,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,6733.906978190386,284.0511346465598,2226
+Bronx,late_evening,constant_e=-2.0,1.72,interior,False,-0.6619794483504597,2481.826981836292,104.68896770779155,2226
+Bronx,late_evening,logistic_k=4_mid=1.2,1.29,interior,False,-0.4043843980001822,1916.5377870040732,80.84381544839957,2226
+Bronx,midday,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,19949.119601485436,794.1697711305825,2835
+Bronx,midday,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,11693.679019056179,465.52261832882266,2835
+Bronx,midday,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,7334.609578837032,291.98908658221956,2835
+Bronx,midday,constant_e=-2.0,1.72,interior,False,-0.6619794483504597,2726.878242220258,108.55638307786646,2835
+Bronx,midday,logistic_k=4_mid=1.2,1.29,interior,False,-0.4043843980001822,2099.701056125055,83.58860643962011,2835
+Bronx,morning_peak,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,20708.769638666596,778.0096953764518,2731
+Bronx,morning_peak,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,12119.059869758341,455.30208902003943,2731
+Bronx,morning_peak,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,7583.488329979689,284.90477939752043,2731
+Bronx,morning_peak,constant_e=-2.0,1.72,interior,False,-0.6619794483504597,2797.6418780538024,105.10486828985707,2731
+Bronx,morning_peak,logistic_k=4_mid=1.2,1.29,interior,False,-0.4043843980001822,2159.7271211590873,81.13898937249628,2731
+Bronx,overnight,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,20099.615169783632,632.5377194617511,1342
+Bronx,overnight,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,11544.197891618895,363.29753309691733,1342
+Bronx,overnight,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,7026.733604498234,221.13229591262908,1342
+Bronx,overnight,constant_e=-2.0,1.65,interior,False,-0.6326905417814508,2360.945788524178,74.29929639105549,1342
+Bronx,overnight,logistic_k=4_mid=1.2,1.27,interior,False,-0.3761308746414964,1888.923386457105,59.44468493624433,1342
+Brooklyn,evening_peak,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,21841.939672057346,702.8569694250954,7819
+Brooklyn,evening_peak,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,12671.876662540879,407.7713317446933,7819
+Brooklyn,evening_peak,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,7829.864775889427,251.95908010085532,7819
+Brooklyn,evening_peak,constant_e=-2.0,1.69,interior,False,-0.6498722033542244,2769.6292297885107,89.12455743894809,7819
+Brooklyn,evening_peak,logistic_k=4_mid=1.2,1.2799999999999998,interior,False,-0.3903024541375093,2171.3051612141426,69.87094499031238,7819
+Brooklyn,late_evening,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,20771.64487306164,623.6261859441108,5884
+Brooklyn,late_evening,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,11912.930260989651,357.6613844247823,5884
+Brooklyn,late_evening,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,7235.317750847558,217.2256285252829,5884
+Brooklyn,late_evening,constant_e=-2.0,1.65,interior,False,-0.6326905417814508,2412.5574140821127,72.43210577253885,5884
+Brooklyn,late_evening,logistic_k=4_mid=1.2,1.27,interior,False,-0.3761308746414964,1936.0963857997012,58.12733714999626,5884
+Brooklyn,midday,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,22814.663032428743,628.4347985663412,6232
+Brooklyn,midday,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,13094.92839219533,360.70261807911874,6232
+Brooklyn,midday,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,7962.676780154371,219.33364394961612,6232
+Brooklyn,midday,constant_e=-2.0,1.65,interior,False,-0.6326905417814508,2666.1484091281527,73.43963117302529,6232
+Brooklyn,midday,logistic_k=4_mid=1.2,1.27,interior,False,-0.3761308746414964,2136.057768259499,58.83817049649948,6232
+Brooklyn,morning_peak,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,24297.86225301553,621.3243550035837,4540
+Brooklyn,morning_peak,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,13929.97717796766,356.2055787126395,4540
+Brooklyn,morning_peak,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,8455.486684203315,216.2165443032754,4540
+Brooklyn,morning_peak,constant_e=-2.0,1.65,interior,False,-0.6326905417814508,2813.710200653301,71.94981424223646,4540
+Brooklyn,morning_peak,logistic_k=4_mid=1.2,1.27,interior,False,-0.3761308746414964,2259.853857148256,57.78706890235753,4540
+Brooklyn,overnight,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,23581.57545423795,496.68789101761035,3596
+Brooklyn,overnight,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,13169.282970360013,277.3785575715947,3596
+Brooklyn,overnight,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,7671.344306044668,161.57800109807846,3596
+Brooklyn,overnight,constant_e=-2.0,1.56,interior,False,-0.589086127547666,2195.735070561204,46.247759126477376,3596
+Brooklyn,overnight,logistic_k=4_mid=1.2,1.24,interior,False,-0.33318531622716585,1890.2956902401365,39.814429769844736,3596
+Manhattan,evening_peak,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,27613.24225977615,465.6046968778672,11035
+Manhattan,evening_peak,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,15284.38148990966,257.7198194846374,11035
+Manhattan,evening_peak,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,8774.449078909567,147.95164817016632,11035
+Manhattan,evening_peak,constant_e=-2.0,1.53,interior,False,-0.5728138750053399,2372.6452870115477,40.006703278989285,11035
+Manhattan,evening_peak,logistic_k=4_mid=1.2,1.23,interior,False,-0.31876328604609083,2102.474634442468,35.45118156186146,11035
+Manhattan,late_evening,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,25042.736036047714,484.6640627004699,8835
+Manhattan,late_evening,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,13939.30376339732,269.7740208361961,8835
+Manhattan,late_evening,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,8076.42681358698,156.30695567535304,8835
+Manhattan,late_evening,constant_e=-2.0,1.5499999999999998,interior,False,-0.5837669094693028,2264.35625439011,43.82317092166784,8835
+Manhattan,late_evening,logistic_k=4_mid=1.2,1.24,interior,False,-0.33318531622716585,1969.9683000130308,38.12573986728558,8835
+Manhattan,midday,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,28604.06991835481,406.6170444507117,8608
+Manhattan,midday,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,15505.257013133712,220.41275238540325,8608
+Manhattan,midday,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,8588.771518728334,122.0924469970891,8608
+Manhattan,midday,constant_e=-2.0,1.47,interior,False,-0.5372298579295663,2003.3615719963632,28.47849846879921,8608
+Manhattan,midday,logistic_k=4_mid=1.2,1.22,interior,False,-0.3043066476024653,1928.4188148753365,27.413160477019744,8608
+Manhattan,morning_peak,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,26969.070675907507,387.68816039480856,5568
+Manhattan,morning_peak,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,14499.958101216282,208.44107494902326,5568
+Manhattan,morning_peak,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,7915.969393614856,113.79434051814553,5568
+Manhattan,morning_peak,constant_e=-2.0,1.45,interior,False,-0.5243757431629013,1731.9060964937005,24.89664907608474,5568
+Manhattan,morning_peak,logistic_k=4_mid=1.2,1.21,interior,False,-0.2898268754530826,1732.3937968599082,24.903659909348928,5568
+Manhattan,overnight,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,27593.26310125124,427.49851163362126,4867
+Manhattan,overnight,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,15079.164172386209,233.61935182221407,4867
+Manhattan,overnight,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,8471.421597290017,131.24653329233018,4867
+Manhattan,overnight,constant_e=-2.0,1.5,interior,False,-0.5555555555555556,2097.880877721372,32.50217089293269,4867
+Manhattan,overnight,logistic_k=4_mid=1.2,1.22,interior,False,-0.3043066476024653,1950.4405242335204,30.217898408032802,4867
+Queens,evening_peak,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,27674.125767205354,656.2064882293669,5598
+Queens,evening_peak,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,15952.612597459396,378.2669768404219,5598
+Queens,evening_peak,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,9763.374198709926,231.5082886483403,5598
+Queens,evening_peak,constant_e=-2.0,1.66,interior,False,-0.6371026273769778,3343.115049548067,79.27165630685863,5598
+Queens,evening_peak,logistic_k=4_mid=1.2,1.27,interior,False,-0.3761308746414964,2654.510377510992,62.943521592978726,5598
+Queens,late_evening,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,28294.76426128917,627.1885178982826,3908
+Queens,late_evening,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,16237.052878436996,359.91440097613844,3908
+Queens,late_evening,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,9870.293808080154,218.78729532939863,3908
+Queens,late_evening,constant_e=-2.0,1.65,interior,False,-0.6326905417814508,3301.3495313329818,73.17850399813096,3908
+Queens,late_evening,logistic_k=4_mid=1.2,1.27,interior,False,-0.3761308746414964,2646.0933672808524,58.65393900863476,3908
+Queens,midday,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,27052.21098118334,611.0143013032683,4626
+Queens,midday,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,15482.044257910544,349.68492821431084,4626
+Queens,midday,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,9372.720391053055,211.6967890363418,4626
+Queens,midday,constant_e=-2.0,1.6400000000000001,interior,False,-0.6281975014872101,3090.0968493617597,69.7944197125146,4626
+Queens,midday,logistic_k=4_mid=1.2,1.26,interior,False,-0.36188023937746916,2491.582530115738,56.276086262857596,4626
+Queens,morning_peak,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,25451.223679260875,635.2518639771772,3790
+Queens,morning_peak,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,14624.208532435376,365.01410881043756,3790
+Queens,morning_peak,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,8907.286414945074,222.32213151634096,3790
+Queens,morning_peak,constant_e=-2.0,1.65,interior,False,-0.6326905417814508,2999.5687733064865,74.86797799523396,3790
+Queens,morning_peak,logistic_k=4_mid=1.2,1.27,interior,False,-0.3761308746414964,2397.712720682621,59.84590345400859,3790
+Queens,overnight,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,24733.238508961425,598.0556689725478,2468
+Queens,overnight,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,14122.653652305427,341.48916950915617,2468
+Queens,overnight,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,8520.011887801205,206.0159411541199,2468
+Queens,overnight,constant_e=-2.0,1.63,interior,False,-0.6236215137942716,2774.578898664524,67.08998656834626,2468
+Queens,overnight,logistic_k=4_mid=1.2,1.26,interior,False,-0.36188023937746916,2249.3277863522844,54.389288063431316,2468
+Staten Island,evening_peak,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,21378.437284641208,811.0718926638747,434
+Staten Island,evening_peak,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,12552.127958490577,476.21245859565875,434
+Staten Island,evening_peak,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,7891.626211868729,299.39869423732927,434
+Staten Island,evening_peak,constant_e=-2.0,1.73,interior,False,-0.6658759063116042,2956.5895827269287,112.16941054973236,434
+Staten Island,evening_peak,logistic_k=4_mid=1.2,1.29,interior,False,-0.4043843980001822,2270.782017073083,86.15070614809284,434
+Staten Island,late_evening,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,21403.909651393093,717.033551072735,245
+Staten Island,late_evening,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,12439.877344870927,416.73738923306996,245
+Staten Island,late_evening,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,7706.654581247125,258.17385661235613,245
+Staten Island,late_evening,constant_e=-2.0,1.69,interior,False,-0.6498722033542244,2750.145464407444,92.13020426771888,245
+Staten Island,late_evening,logistic_k=4_mid=1.2,1.2799999999999998,interior,False,-0.3903024541375093,2149.0922237181167,71.99484831758791,245
+Staten Island,midday,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,22147.651408770485,761.2769251456797,380
+Staten Island,midday,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,12938.116136639675,444.7193559213393,380
+Staten Island,midday,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,8075.261954294799,277.56941252366914,380
+Staten Island,midday,constant_e=-2.0,1.71,interior,False,-0.6580144317909784,2954.0247818404455,101.53812073424152,380
+Staten Island,midday,logistic_k=4_mid=1.2,1.2799999999999998,interior,False,-0.3903024541375093,2287.3689840710886,78.62329033125704,380
+Staten Island,morning_peak,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,21623.81076197302,720.695146896725,316
+Staten Island,morning_peak,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,12573.314566177016,419.05318576802387,316
+Staten Island,morning_peak,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,7794.436807686155,259.7790390383561,316
+Staten Island,morning_peak,constant_e=-2.0,1.69,interior,False,-0.6498722033542244,2787.576627169888,92.90651721467309,316
+Staten Island,morning_peak,logistic_k=4_mid=1.2,1.2799999999999998,interior,False,-0.3903024541375093,2176.6001886270815,72.54342030391058,316
+Staten Island,overnight,constant_e=-0.3,2.5,boundary: grid too narrow or objective monotone,True,-0.2403422070676261,23256.05661375103,622.20480677905,114
+Staten Island,overnight,constant_e=-0.8,2.5,boundary: grid too narrow or objective monotone,True,-0.5195502264074275,13334.656161833635,356.76242530872213,114
+Staten Island,overnight,constant_e=-1.2,2.5,boundary: grid too narrow or objective monotone,True,-0.6669787170392507,8095.920193437469,216.60251964977854,114
+Staten Island,overnight,constant_e=-2.0,1.65,interior,False,-0.6326905417814508,2696.15267879253,72.13429105444314,114
+Staten Island,overnight,logistic_k=4_mid=1.2,1.27,interior,False,-0.3761308746414964,2164.76339069979,57.917221720053035,114

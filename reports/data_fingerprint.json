@@ -1,0 +1,13 @@
+{
+  "data_sha256": "099b640381bdaddaaa5d3cdb831a279862385e2dfc2cd0fb19ec0b223a0b062d",
+  "components": {
+    "raw_trip_files_sha256": {
+      "2024-01": "9897de352aa52cea36b70348cc6721b8d4494327ce39c85f0dba83d86ecaa098",
+      "2024-02": "54bafa7bcf3f06e7833fcbccf7ef158eb793a72ee1c4bb8bf080e56ae71a15d6",
+      "2024-03": "ff25b93f890f889637963b749d0839ec5a15f075d23ea5297b3312ed9a10d6d9"
+    },
+    "zone_lookup_sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "modeling_frame_sha256": "e6f353f483b9fecfb856a3ed01aa48f5b9265f12d8d8cd6330bf4cb6815f0ddc",
+    "market_profile_sha256": "759af15106c0fc30e5b80aa742527f46025702c3da79c10ab25a127ecdaefc13"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "package_version": "1.0.0",
+  "winner_family": "hgb",
+  "runner_up_family": "rf",
+  "selected_params": {
+    "l2_regularization": 0.0,
+    "learning_rate": 0.03,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 50
+  },
+  "primary_metric": "mae",
+  "cv_winner": {
+    "family": "hgb",
+    "feature_set": "full",
+    "folds": 20,
+    "mae_mean": 3.526610207535709,
+    "mae_sd": 0.12296068282665164,
+    "rmse_mean": 6.776719082806432,
+    "rmse_sd": 0.333936382157094,
+    "r2_mean": 0.8233855271467382,
+    "r2_sd": 0.014455960086366284
+  },
+  "test_winner": {
+    "model": "hgb",
+    "feature_set": "full",
+    "role": "winner",
+    "mae": 3.7886195436268513,
+    "rmse": 7.24840567754376,
+    "r2": 0.8277969768572986,
+    "mdape": 0.11191398921015541,
+    "p90_abs_error": 8.420294665901418,
+    "bias": -0.9300293604986619
+  },
+  "policy_alpha": 0.3,
+  "policy_bounds": [
+    0.8,
+    1.5
+  ],
+  "observed_multiplier": {
+    "spearman_test": {
+      "rho": 0.04286430240049477,
+      "p_value": 1.946717387202961e-42,
+      "n": 101357
+    },
+    "spearman_train_oof": {
+      "rho": 0.03922966666934422,
+      "p_value": 4.098137533056446e-64,
+      "n": 185566
+    },
+    "note": "Observed multiplier = fare / no-surge prediction. Descriptive association, not a causal effect."
+  },
+  "realized_economics_test": {
+    "mean_fare": 23.674389040717468,
+    "mean_driver_pay": 18.152386416330398,
+    "driver_share_of_fare_median": 0.7394190871369294,
+    "mean_realized_margin_per_trip": 5.522002624387066,
+    "note": "Realized margin = observed base fare - observed driver pay (descriptive, excludes tolls, tips and fees)."
+  },
+  "train_rows": 185566,
+  "test_rows": 101357,
+  "train_days": 60,
+  "test_days": 31,
+  "seed": 20240101
+}

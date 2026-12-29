@@ -1,0 +1,23 @@
+{
+  "train_months": [
+    "2024-01",
+    "2024-02"
+  ],
+  "test_months": [
+    "2024-03"
+  ],
+  "train_rows": 185566,
+  "test_rows": 101357,
+  "train_days": 60,
+  "test_days": 31,
+  "shared_days": [],
+  "profile_days_used": 60,
+  "profile_uses_test_days": false,
+  "time_order": "all train days precede all test days",
+  "split_key": "request_datetime (not file month)",
+  "sample_rows_in_adjacent_month_file": 26,
+  "train_months_config": [
+    "2024-01",
+    "2024-02"
+  ]
+}

@@ -1,0 +1,61 @@
+# Dynamic pricing engine: full configuration (real NYC TLC HVFHV data, 2024).
+project:
+  name: dynamic-pricing-engine
+  seed: 20240101
+
+data:
+  dataset: NYC TLC High Volume For-Hire Vehicle trip records (fhvhv), 2024-01 to 2024-03
+  raw_dir: data/raw
+  processed_dir: data/processed
+  months: ["2024-01", "2024-02", "2024-03"]
+  train_months: ["2024-01", "2024-02"]
+  test_months: ["2024-03"]
+  window_start: "2024-01-01T00:00:00"
+  window_end: "2024-04-01T00:00:00"
+  bin_minutes: 15
+  zone_min_id: 1
+  zone_max_id: 263
+  sample_fraction: 0.005
+  hashes:
+    "2024-01": "9897de352aa52cea36b70348cc6721b8d4494327ce39c85f0dba83d86ecaa098"
+    "2024-02": "54bafa7bcf3f06e7833fcbccf7ef158eb793a72ee1c4bb8bf080e56ae71a15d6"
+    "2024-03": "ff25b93f890f889637963b749d0839ec5a15f075d23ea5297b3312ed9a10d6d9"
+  zone_lookup: data/reference/taxi_zone_lookup.csv
+  zone_lookup_sha256: "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed"
+
+market:
+  lags: 4
+  smoothing: 1.0
+
+model:
+  primary_metric: mae
+  families: ["ridge", "hgb", "rf"]
+  tuning_budget: 8
+  inner_folds: 3
+  outer_folds: 5
+  outer_repeats: 4
+  min_zone_frequency: 30
+  max_zone_categories: 80
+  rf_max_samples: 0.2
+  bootstrap_draws: 2000
+  permutation_repeats: 3
+  permutation_rows: 30000
+
+policy:
+  lower: 0.8
+  upper: 1.5
+  alpha_grid: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.75, 1.0]
+
+simulator:
+  grid_min: 0.7
+  grid_max: 2.5
+  grid_step: 0.01
+  scenarios:
+    - {name: "constant_e=-0.3", type: constant, elasticity: -0.3}
+    - {name: "constant_e=-0.8", type: constant, elasticity: -0.8}
+    - {name: "constant_e=-1.2", type: constant, elasticity: -1.2}
+    - {name: "constant_e=-2.0", type: constant, elasticity: -2.0}
+    - {name: "logistic_k=4_mid=1.2", type: logistic, slope: 4.0, midpoint: 1.2}
+
+elasticity_audit:
+  min_trips_per_cell: 10

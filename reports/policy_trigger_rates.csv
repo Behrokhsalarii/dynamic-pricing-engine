@@ -1,0 +1,6 @@
+branch,trips,share,status
+neutral,210,0.0020718845269690304,active
+surge,61926,0.6109691486527817,active
+capped_surge,138,0.0013615241177225056,active
+discount,38989,0.3846700277237882,active
+floored_discount,94,0.0009274149787385183,active

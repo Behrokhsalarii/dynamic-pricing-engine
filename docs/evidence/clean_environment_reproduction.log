@@ -1,0 +1,64 @@
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+PIP_EXIT=0
+No broken requirements found.
+PIPCHECK_EXIT=0
+python scripts/download_data.py
+data/raw/fhvhv_tripdata_2024-01.parquet: downloaded, sha256 verified
+data/raw/fhvhv_tripdata_2024-02.parquet: downloaded, sha256 verified
+data/raw/fhvhv_tripdata_2024-03.parquet: downloaded, sha256 verified
+data/reference/taxi_zone_lookup.csv: present, sha256 verified
+python scripts/run_data_stages.py --stages aggregate,frame,identification
+aggregate: valid=57361878 sample=286923 seconds=48.0
+frame: rows=286923 train=185566 test=101357
+identification: cells=488091 verdict=Price elasticity of demand is not identified from this dataset; the simulator's scenarios are assumptions, not estimates.
+python scripts/validate_data.py
+[PASS] raw SHA-256 matches pin: fhvhv_tripdata_2024-01.parquet
+[PASS] raw SHA-256 matches pin: fhvhv_tripdata_2024-02.parquet
+[PASS] raw SHA-256 matches pin: fhvhv_tripdata_2024-03.parquet
+[PASS] zone lookup SHA-256 matches pin
+[PASS] cleaning report reconciles: input = kept + dropped
+[PASS] per-month input rows sum to total
+[PASS] no calendar day is shared between train and test
+[PASS] demand profile uses training days only
+[PASS] train precedes test in time
+[PASS] modelling frame has train and test rows
+[PASS] train and test share no day in the modelling frame
+[PASS] primary feature set contains no banned column
+[PASS] cost and driver pay are absent from features
+validation passed
+python scripts/run_model_stage.py
+Matplotlib is building the font cache; this may take a moment.
+winner=hgb alpha=0.3 seconds=1128
+python scripts/check_policy.py
+[PASS] policy alpha 0.3 consistent across selection, bundle and metrics
+[INFO] inactive branches (documented, not removed): none
+python scripts/score_examples.py
+base=45.32 (model) multiplier=1.106 dynamic=50.14 branch=surge
+base=30.00 (supplied) multiplier=0.817 dynamic=24.51 branch=discount
+wrote outputs/example_predictions.json
+python -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=900 notebooks/01_pricing_report.ipynb
+[NbConvertApp] Converting notebook notebooks/01_pricing_report.ipynb to notebook
+[NbConvertApp] Writing 326422 bytes to notebooks/01_pricing_report.ipynb
+python -m pytest -q
+............................................................             [100%]
+MAKE_ALL_EXIT=0
+ruff check src scripts tests
+All checks passed!
+ruff format --check src scripts tests
+32 files already formatted
+mypy src
+Success: no issues found in 16 source files
+LINT_EXIT=0
+ M notebooks/01_pricing_report.ipynb
+ M reports/cleaning_report.json
+ M reports/cv_folds.csv
+ M reports/cv_paired_differences.csv
+ M reports/cv_summary.csv
+ M reports/test_bootstrap_differences.csv
+ M reports/test_results.csv
+ M reports/tuning_results.csv
+?? reports/data_fingerprint.json
+REPRO_DONE
+finished

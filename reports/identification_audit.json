@@ -1,0 +1,14 @@
+{
+  "verdict": "Price elasticity of demand is not identified from this dataset; the simulator's scenarios are assumptions, not estimates.",
+  "pooled_fare_coefficient": 0.41947939972474113,
+  "plus_trip_mix_fare_coefficient": 2.619667824144845,
+  "fe_fare_coefficient": 1.125559310905732,
+  "coefficient_spread": 2.2001884244201038,
+  "sign_pattern": [
+    "positive",
+    "positive",
+    "positive"
+  ],
+  "interpretation": "The fare coefficient changes materially in size across the three specifications, so the estimate reflects the conditioning set and the price-setting rule rather than a demand curve. No elasticity is reported.",
+  "cells": 488091
+}

@@ -1,0 +1,65 @@
+{
+  "source": "NYC TLC HVFHV trip records 2024-01..2024-03 (Parquet, SHA-256 verified)",
+  "window": [
+    "2024-01-01 00:00:00",
+    "2024-04-01 00:00:00"
+  ],
+  "totals": {
+    "input_rows": 60303866,
+    "dropped_request_outside_window": 864,
+    "dropped_pickup_before_request": 565796,
+    "dropped_dropoff_not_after_pickup": 4,
+    "dropped_zone_not_in_service_area": 2294784,
+    "dropped_access_a_ride_administered": 45416,
+    "dropped_fare_not_positive_or_missing": 16685,
+    "dropped_miles_not_positive_or_missing": 7578,
+    "dropped_trip_time_not_positive_or_missing": 0,
+    "dropped_driver_pay_not_positive_or_missing": 10861,
+    "kept_rows": 57361878
+  },
+  "valid_trips": 57361878,
+  "sample_trips": 286923,
+  "sample_fraction": 0.005,
+  "months": {
+    "2024-01": {
+      "input_rows": 19663930,
+      "dropped_request_outside_window": 858,
+      "dropped_pickup_before_request": 188251,
+      "dropped_dropoff_not_after_pickup": 1,
+      "dropped_zone_not_in_service_area": 730341,
+      "dropped_access_a_ride_administered": 13855,
+      "dropped_fare_not_positive_or_missing": 7071,
+      "dropped_miles_not_positive_or_missing": 2598,
+      "dropped_trip_time_not_positive_or_missing": 0,
+      "dropped_driver_pay_not_positive_or_missing": 3429,
+      "kept_rows": 18717526
+    },
+    "2024-02": {
+      "input_rows": 19359148,
+      "dropped_request_outside_window": 0,
+      "dropped_pickup_before_request": 199220,
+      "dropped_dropoff_not_after_pickup": 1,
+      "dropped_zone_not_in_service_area": 741921,
+      "dropped_access_a_ride_administered": 15007,
+      "dropped_fare_not_positive_or_missing": 8458,
+      "dropped_miles_not_positive_or_missing": 2315,
+      "dropped_trip_time_not_positive_or_missing": 0,
+      "dropped_driver_pay_not_positive_or_missing": 3604,
+      "kept_rows": 18388622
+    },
+    "2024-03": {
+      "input_rows": 21280788,
+      "dropped_request_outside_window": 6,
+      "dropped_pickup_before_request": 178325,
+      "dropped_dropoff_not_after_pickup": 2,
+      "dropped_zone_not_in_service_area": 822522,
+      "dropped_access_a_ride_administered": 16554,
+      "dropped_fare_not_positive_or_missing": 1156,
+      "dropped_miles_not_positive_or_missing": 2665,
+      "dropped_trip_time_not_positive_or_missing": 0,
+      "dropped_driver_pay_not_positive_or_missing": 3828,
+      "kept_rows": 20255730
+    }
+  },
+  "config_sha256": "a291c7c77456898cdc7fe5b5af0e56720cee976c7347dd03b4ce77148464959a"
+}

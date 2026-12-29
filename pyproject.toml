@@ -1,0 +1,28 @@
+[project]
+name = "dynamic-pricing-engine"
+version = "1.0.0"
+description = "Historical fare-model and transparent surge-policy engine built on NYC TLC high-volume FHV trip records."
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "NPY"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = false
+warn_unused_ignores = true
+ignore_missing_imports = false
+files = ["src"]
+
+[[tool.mypy.overrides]]
+module = ["sklearn.*", "joblib.*", "pyarrow.*", "matplotlib.*", "yaml.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
